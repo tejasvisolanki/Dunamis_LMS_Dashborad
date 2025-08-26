@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import CourseDetails from "./CourseDetails";
-// hii
+
 const dummyCourses = [
   {
     id: 1,
